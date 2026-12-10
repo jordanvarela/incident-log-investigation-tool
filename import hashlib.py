@@ -11,6 +11,7 @@ import streamlit as st
 from PIL import Image
 
 
+DB_PATH = "incident_tracker.db"
 MAX_UPLOAD_BYTES = 5 * 1024 * 1024
 ALLOWED_EXTENSIONS = {".log", ".txt", ".csv", ".json", ".png", ".jpg", ".jpeg"}
 
